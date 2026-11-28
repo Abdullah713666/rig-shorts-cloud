@@ -1,2 +1,0 @@
-// voice activity per frame (1 = narrator speaking, +-3 frames), from vo.wav by scripts/voact.py
-export const VO_ACT: number[] = [];
