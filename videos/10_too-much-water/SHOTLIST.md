@@ -1,0 +1,13 @@
+# Shot List: Video 10 — What happens if you drink too much water?
+
+Duration: 1095 frames (36.5 s at 30 fps; VO ends ~1065). World: bright outdoor park running track + hydration station.
+
+| Shot | Frames | Word Anchor | Camera | Action, Gag, Flash & Hero Word |
+|---|---|---|---|---|
+| **A** | `0–256` | `WHAT` (0) → `CHUGGING` (121) → `RIGHT?` (199) | Low dutch establishing (`pos [1.5, 0.42, 3.9]`, roll `-7°`, fov `54`) → smooth push-in to face (`pos [0.5, 1.56, 2.7]`, roll `4°`, fov `46`) | "You" jogs up to the hydration table stacked with giant blue 5-gallon jugs, tilts a jug up to chug on `CHUGGING`, then lowers it for a smug half-lidded thumbs-up on `SUPER HEALTHY... RIGHT?`. |
+| **B** | `257–385` | `WRONG.` (257) → `ONE LITER` (333) | Worm's-eye angle (`pos [-2.1, 0.48, 3.6]`, roll `7°`, fov `56`) | **Silhouette flash (1f)** on `WRONG.` (257) + ragdoll knockback stumble onto the track. Gets up beside the hydration table as a single 1L bottle stands on it; hero words **`1`** / **`LITER`** slam in (`333–384`). |
+| **C** | `386–544` | `THREE LITERS` (389) → `FLOODS` (451) → `BLOOD` (471) | High diagonal (`pos [2.2, 2.25, 3.6]`, roll `-6°`, fov `50`) | Three giant blue jugs pour down as hero words **`3`** / **`LITERS`** slam in (`389–446`). **X-ray flash (2f)** on `BLOOD` (471) + splash spray; belly begins swelling. |
+| **D** | `545–685` | `NOW` (545) → `SWELL` (631) → `BALLOONS` (652) | Low hero angle looking up (`pos [-1.3, 0.58, 3.3]`, roll `6°`, fov `54`) | Torso/belly inflates like an overfilled water balloon with sloshing blue bulge and squash-and-stretch wobble; scared wide eyes, tiny pupils, hovering off tiptoes on `BALLOONS`. |
+| **E** | `686–845` | `BRAIN` (711) → `SKULL.` (812) | Tight close-up push-in on head (`pos [0.35, 1.60, 2.15]`, roll `-4°`, fov `44`) | Character clutches near head looking terrified; pulsing head stress lines; **2-frame X-ray flash** on `SKULL.` (812) revealing glowing white skeleton + pulsing pink brain inside skull + hero word **`SKULL`** (`812–844`). |
+| **F** | `846–969` | `EVEN` (846) → `OUTRUN` (918) → `KIDNEYS.` (935) | Side tracking (`pos [x + 0.5, 1.05, 5.2]`, roll `0°`, fov `48`) | Character sprints frantically down the terracotta track while a huge rolling blue water jug chases behind; trips into ragdoll launch on `OUTRUN` (918) and skids to a stop. |
+| **G** | `970–1094` | `NEXT TIME` (970) → `THIRSTY.` (1041) | Low deadpan close-medium (`pos [0.85, 0.88, 2.75]`, roll `3°`, fov `48`) | Character kneels dazed (drifting pupils) on the track staring in dread at one tiny harmless paper cup of water; inches backward slightly on `THIRSTY.` as a single water drop splashes into the cup. |
