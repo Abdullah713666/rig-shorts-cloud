@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+.venv-earshot/
+.tools/
+.cache/
+tmp/
+__pycache__/
+*.pyc
+studio/out/
+studio/build/
+# big intermediates (re-creatable); keep final*.mp4, PUBLISH.md and the qa/*.png sheets the user saw
+videos/*/render/
+videos/*/qa/crops/
+*.tmp.wav
+.env

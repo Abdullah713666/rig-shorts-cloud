@@ -1,0 +1,12 @@
+[
+ {"need": "train horn", "query": "train horn", "n": 4, "max_dur": 8},
+ {"need": "freight train passing", "query": "freight train passing by", "n": 4, "max_dur": 45},
+ {"need": "train clatter bed", "query": "train on tracks clickety clack", "n": 3, "max_dur": 60},
+ {"need": "train brake squeal", "query": "train brake squeal screech", "n": 4, "max_dur": 12},
+ {"need": "air brake hiss", "query": "air brake release hiss", "n": 3, "max_dur": 8},
+ {"need": "heavy breathing", "query": "heavy breathing panting out of breath", "n": 4, "max_dur": 12},
+ {"need": "desert wind bed", "query": "steady light wind ambience", "n": 3, "max_dur": 60},
+ {"need": "bird chirp", "query": "single bird chirp morning", "n": 3, "max_dur": 8},
+ {"need": "running footsteps gravel", "query": "running footsteps on gravel", "n": 3, "max_dur": 12},
+ {"need": "ribbon tear", "query": "finish tape ribbon snap cloth rip", "n": 3, "max_dur": 5}
+]

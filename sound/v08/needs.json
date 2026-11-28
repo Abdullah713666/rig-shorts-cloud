@@ -1,0 +1,18 @@
+[
+ {"need": "iron gate clang", "query": "metal gate clang", "n": 4, "max_dur": 6},
+ {"need": "office lobby ambience", "query": "office lobby ambience", "n": 3, "max_dur": 60},
+ {"need": "city street ambience", "query": "city street ambience", "n": 3, "max_dur": 60},
+ {"need": "water drip", "query": "water drip", "n": 3, "max_dur": 20},
+ {"need": "room tone", "query": "room tone", "n": 3, "max_dur": 60},
+ {"need": "mop on floor", "query": "mop floor", "n": 4, "max_dur": 10},
+ {"need": "shoe squeak", "query": "shoe squeak", "n": 4, "max_dur": 5},
+ {"need": "wooden stick clatter", "query": "wooden stick fall", "n": 4, "max_dur": 5},
+ {"need": "chalk writing", "query": "chalk writing", "n": 3, "max_dur": 8},
+ {"need": "hand clap slap", "query": "hand slap", "n": 3, "max_dur": 4},
+ {"need": "effort grunt", "query": "grunt effort", "n": 4, "max_dur": 4},
+ {"need": "door creak", "query": "door creak", "n": 3, "max_dur": 6},
+ {"need": "birds autumn ambience", "query": "birds countryside ambience", "n": 3, "max_dur": 60},
+ {"need": "cardboard box", "query": "cardboard box", "n": 3, "max_dur": 5},
+ {"need": "riser whoosh", "query": "riser whoosh", "n": 3, "max_dur": 5},
+ {"need": "suitcase drop", "query": "suitcase drop", "n": 3, "max_dur": 5}
+]

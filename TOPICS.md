@@ -1,0 +1,21 @@
+# Topic backlog
+
+Status per row: candidate / picked / made. Evidence = views, age in days, views per day, channel size.
+
+| # | Topic (the searched question) | Lane | Evidence | Status |
+|---|---|---|---|---|
+| 01 | Can lightning strike the same place twice? | myth as a question | "Can Lightning Strike The Same Place Twice?" 26.5M; "Getting Struck By Lightning Twice?" 30.2M | made |
+| 02a | What happens if you fall out of a plane without a parachute? | what happens if | "What If You Fell Out of a Plane With No Parachute?" 1.40M, 13 d, 107k/d, 2.3k subs; Alkemade Short 1.06M, 78 d; autocomplete "what to do if you fall out of a plane without a parachute" | made |
+| 02b | Can jumping save you in a falling elevator? | searched myth as a question | 12.2M, 61 d, 200k/d (42.9k subs, Spanish); 7.87M, 177 d (141k subs); 7.27M, 331 d; autocomplete "what happens if you jump in a falling elevator" | made |
+| 02c | Can you outrun a bear? | could you survive | "Could You Survive a T. Rex by Standing Still?" 5.34M, 34 d, 157k/d (54.8k subs); autocomplete "can you outrun a bear"; needs a new animal rig | candidate |
+| 02d | What happens if you trip in front of a crowd? | what if (body comedy) | "If You Trip in Front of a Crowd…" 1.72M, 2 d, 859k/d (11.8k subs); weak fact angle | candidate |
+| 03a | What happens if you get swallowed by a sperm whale? | what happens if | 8.67M, 22 d, 394k/d (15.4k subs); 742k/d sperm-whale Short (897k subs); Whale Fall film tie-in 4.24M; autocomplete | made |
+| 03b | Can you survive a tsunami? | could you survive | 710k/d (204k subs, PT) and 662k/d (1.25M, RU), both 3 d; 5.15M in 9 d; autocomplete "can you survive a tsunami underwater" | made |
+| 06 | What happens if you jump out of a moving car like in GTA? | what happens if (tie-in: GTA 6 launched 2026-11-19) | GTA 6 out 19 Nov 2026 (ABC News); 24 h Shorts "What If 50 Million Turn On GTA 6 at Once?" 396k (Wait, How Big?), "Jumping Out Of A Moving Vehicle In Every GTA" 31k day-1, FRTN RU 30k day-1; autocomplete "gta 6 can you…"; real-vs-game physics gag with ragdoll + x-ray | made |
+| 07 | Can you outrun a train? | could you survive / searched question | 2026-11-19 scan: "Why You Should Neveer Try to Outrun a Train" 1.62M in 2 d, 811k/d (557k subs); "Why You Should Never Try to Outrun a Train!" 2.33M, 4 d, 582k/d (206k subs); "Never Try to Outrun a Train in a Tunnel" 684k, 6 d, 114k/d (73k subs); Upin & Ipin train chase 835k, 8 d; 5+ channels hit it; autocomplete "can you outrun a train"; sibling "can you outrun a bear" (21k/d) kept as candidate | made |
+| 08a | What if you got Jensen Huang's childhood? (reform school at 9, toilets, roommate deal) | history, one person in a scene (tie-in: Huang resigned ~12 Nov 2026) | 2026-11-21 scan: Spider-Man parody "after leaving Nvidia" 9.91M, 9 d, 1.10M/d (3.1k subs); "I can clean TOILETS" 1.05M, 15 d, 70k/d (1.9k subs); "How a Dishwasher Built a Trillion-Dollar Empire" 106k in 1 d; autocomplete "how did jensen huang start nvidia" | made |
+| 08b | Could you survive Jensen Huang's first job at Denny's? | could you survive / history (same tie-in) | CNN origin Short 1.21M, 8 d, 151k/d; Oregonian Denny's Short 683k, 9 d; 60 Minutes Denny's booth 53k, 3 d | candidate |
+| 08c | How much did Nvidia lose when Jensen Huang quit? | news explained / scale | PT Short 711k, 8 d, 89k/d (167k subs); English versions < 1k/d; figures differ by source | candidate |
+| 08d | Can you lift an Nvidia AI server rack? | what happens if (body vs object) | rack ~3,245 lb (HPE spec); GPU-price Shorts 456k/d; no direct question demand found | candidate |
+| 09a | How many paintings did Van Gogh sell while he was alive? | history, one person (tie-in: $190.4M record sale, Sotheby's 2026-11-18) | 2026-11-22 scan: sale news Shorts 58.8k/3 d (Il Mattino), 58.4k/3 d (Khaleej Times), 33k/2 d (11k subs, KR); "Neil Can Tell The Exact Night Van Gogh Painted The Starry Night" 96k/4 d (11.9k subs); autocomplete "how much did van gogh sell while alive"; no comedy/explainer take yet | made |
+| 09b | What happens if the internet shuts down? | what happens if (tie-in: Nov 2026 outage wave, FAA ground stop) | rumour posts "15 days until America goes dark" (IBTimes); weak body angle | candidate |
