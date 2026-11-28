@@ -1,0 +1,21 @@
+{
+  "out": "$RS/studio/public/videos/10_too-much-water/sfx",
+  "items": [
+    {"name": "bed", "src": "v08/ov-freesound-490850_birds-autumn-ambience.mp3", "start": 20.0, "end": 45.0, "kind": "bed"},
+    {"name": "gulp", "src": "v03/ov-freesound-450624_big-gulp-swallow.mp3", "start": 0.0, "end": 1.6},
+    {"name": "splash", "src": "v03/ov-freesound-364700_splash.mp3", "start": 0.0, "end": 0.9},
+    {"name": "bubbles", "src": "v03/ov-freesound-96125_bubbles.mp3", "start": 0.0, "end": 1.4},
+    {"name": "squelch", "src": "v03/ov-freesound-649981_wet-squelch-squish.mp3", "start": 0.0, "end": 0.8},
+    {"name": "heart", "src": "v03/ov-freesound-22416_heartbeat.mp3", "start": 0.0, "end": 1.4},
+    {"name": "drip", "src": "v08/ov-freesound-273331_water-drip.mp3", "start": 4.02, "end": 4.95},
+    {"name": "swoosh1", "src": "whooshes/ov-freesound-607250_swoosh-transition.mp3", "start": 0.12, "end": 0.55},
+    {"name": "swoosh2", "src": "whooshes/ov-freesound-60002_swoosh-transition.mp3", "start": 0.0, "end": 0.33},
+    {"name": "pop", "src": "comedy/ov-freesound-392624_cartoon-pop.mp3", "start": 0.12, "end": 0.48},
+    {"name": "boing", "src": "comedy/ov-freesound-82545_boing.mp3", "start": 0.0, "end": 0.85},
+    {"name": "thud", "src": "v04/ov-freesound-346692_body-thud-on-floor.mp3", "start": 0.4, "end": 1.0},
+    {"name": "slam", "src": "v09/ov-freesound-618138_gavel-strike.mp3", "start": 0.0, "end": 0.45},
+    {"name": "crack", "src": "body/ov-freesound-594277_branch-snap.mp3", "start": 0.0, "end": 0.38},
+    {"name": "steps", "src": "v07/ov-freesound-436525_running-footsteps-gravel.mp3", "start": 3.0, "end": 4.0},
+    {"name": "squeak", "src": "v08/ov-freesound-187343_shoe-squeak.mp3", "start": 0.0, "end": 0.38}
+  ]
+}

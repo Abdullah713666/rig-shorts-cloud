@@ -101,7 +101,7 @@ const keyCtl = (t: number) => {
   if (t < W.next) {
     return runCtl(SPRINT_A, SPRINT_B, W.even, W.outrun + 8, Math.min(t, W.outrun));
   }
-  const back = smooth(u01(t, W.thirsty, W.thirsty + 24)) * 0.28;
+  const back = smooth(u01(t, W.thirsty, W.thirsty + 24)) * 0.16;
   return kneelCtl([-back, 0, 0.1], 18);
 };
 

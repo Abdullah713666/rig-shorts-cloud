@@ -15,3 +15,4 @@ export EARSHOT_THREADS="${EARSHOT_THREADS:-2}"
 export REMOTION_CONCURRENCY="${REMOTION_CONCURRENCY:-2}"
 mkdir -p "$RS/tmp"
 unset _here
+export NODE_OPTIONS="${NODE_OPTIONS:+$NODE_OPTIONS }--dns-result-order=ipv4first"

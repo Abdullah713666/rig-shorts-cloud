@@ -126,16 +126,49 @@ const drawFarWorld = (sc: Scene) => {
   ], {z: 920});
 };
 
-// ---- sound (populated in Phase 4)
+// ---- sound (Phase 4: vetted CC0 kit, levelled with level_sfx.py)
 const MIX = makeMix(['voice', 'bed', 'whooshes', 'impacts', 'comedy'] as const);
 export const V10TooMuchWaterMix = MIX.schema;
 export const V10TooMuchWaterMixDefault = MIX.defaults;
 type Mix = typeof MIX.defaults;
 const HAS_VO = true;
-const CUES: Cue[] = [];
+const PK: Record<string, number> = {
+  boing: 0.03, bubbles: 0.1, crack: 0.16, drip: 0.4, gulp: 0.66, heart: 0.03,
+  pop: 0.04, slam: 0.02, splash: 0.06, squeak: 0.1, squelch: 0.23, steps: 0.35,
+  swoosh1: 0.15, swoosh2: 0.09, thud: 0.14,
+};
+const CUES: Cue[] = [
+  [8, 'steps', PK.steps, 0.11, 'impacts'],
+  [126, 'gulp', PK.gulp, 0.34, 'comedy'],
+  [188, 'pop', PK.pop, 0.24, 'comedy'],
+  [W.wrong, 'slam', PK.slam, 0.38, 'impacts'],
+  [W.wrong + 2, 'splash', PK.splash, 0.3, 'impacts'],
+  [276, 'thud', PK.thud, 0.32, 'impacts'],
+  [W.one, 'pop', PK.pop, 0.22, 'comedy'],
+  [W.liter, 'pop', PK.pop, 0.06, 'comedy'],
+  [386, 'swoosh1', PK.swoosh1, 0.24, 'whooshes'],
+  [W.three, 'pop', PK.pop, 0.22, 'comedy'],
+  [404, 'splash', PK.splash, 0.24, 'impacts'],
+  [W.blood, 'crack', PK.crack, 0.32, 'impacts'],
+  [W.blood + 4, 'bubbles', PK.bubbles, 0.24, 'comedy'],
+  [W.now, 'swoosh2', PK.swoosh2, 0.24, 'whooshes'],
+  [W.swell, 'squelch', PK.squelch, 0.24, 'comedy'],
+  [662, 'boing', PK.boing, 0.3, 'comedy'],
+  [680, 'swoosh1', PK.swoosh1, 0.14, 'whooshes'],
+  [720, 'heart', PK.heart, 0.24, 'impacts'],
+  [W.skull, 'slam', PK.slam, 0.36, 'impacts'],
+  [W.skull + 1, 'crack', PK.crack, 0.3, 'impacts'],
+  [W.even, 'swoosh2', PK.swoosh2, 0.24, 'whooshes'],
+  [864, 'steps', PK.steps, 0.2, 'impacts'],
+  [W.outrun, 'squeak', PK.squeak, 0.15, 'comedy'],
+  [W.outrun + 2, 'boing', PK.boing, 0.13, 'comedy'],
+  [935, 'thud', PK.thud, 0.32, 'impacts'],
+  [W.next, 'swoosh1', PK.swoosh1, 0.22, 'whooshes'],
+  [1058, 'drip', PK.drip, 0.42, 'comedy'],
+];
 const duck = duckOf(VO_ACT);
-const bedVol = (fr: number) => 0.35 * duck(fr) * fadeIn(fr) * fadeOut(fr, N);
-const HAS_BED = false;
+const bedVol = (fr: number) => 0.25 * duck(fr) * fadeIn(fr) * fadeOut(fr, N);
+const HAS_BED = true;
 
 export const V10TooMuchWater: React.FC<Partial<Mix>> = (props) => {
   const mix: Mix = {...MIX.defaults, ...props};
